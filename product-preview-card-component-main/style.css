@@ -1,0 +1,139 @@
+/* Montserrat */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+/* Fraunces */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap");
+:root{
+    --clr-green500: hsl(158, 36%, 37%);
+    --clr-green700: hsl(158, 42%, 18%);
+    --clr-black: hsl(212, 21%, 14%);
+    --clr-grey: hsl(228, 12%, 48%);
+    --clr-cream: hsl(30, 38%, 92%);
+    --clr-white: hsl(0, 0%, 100%);
+    --fs-14: 0.875rem;
+    --fw-500: 500;
+    --fw-700: 700;
+    --font-Fraunces: 'Fraunces', sans-serif;
+    --font-Montserrat: 'Montserrat', sans-serif; 
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+footer{
+    text-indent: -9999999999999px;
+}
+body{
+    background: var(--clr-cream);
+}
+.container{
+    padding-top: 5rem;
+    padding-bottom: 10.813rem;
+    padding-inline: 0.938rem;
+}
+.wrapper{
+    background: var(--clr-white);
+    display: flex;
+    border-radius: 1.2rem;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.desk{
+    display: none;
+}
+.mobile{
+    border-radius: 1.2rem 1.2rem 0 0;
+    max-width: 100%;
+    width: 36rem;
+    max-height: 30rem;
+}
+.product-info{
+    overflow: hidden;
+    max-width: 100%;
+    padding: 1.5rem;
+}
+.perfume{
+    letter-spacing: .4rem;
+    color: var(--clr-grey);
+    font-family: var(--font-Montserrat);
+}
+h1{
+    font-size: 1.938rem;
+    margin-top: 1.3rem;
+}
+p{
+    font-family: var(--font-Montserrat);
+    color: var(--clr-grey);
+    line-height: 1.5rem;
+    margin-top: 2.125rem;
+}
+.money{
+    font-size: 1.9rem;
+    font-family: var(--font-Fraunces);
+    color: var(--clr-green500);
+}
+.line{
+    margin-block-start: 2rem;
+    color: var(--clr-grey);
+    font-size: var(--fs-14);
+    font-family: var(--font-Montserrat);
+    text-decoration: line-through;
+}
+.grana{
+    margin-top: 1rem;
+    gap: 1.5rem;
+    max-width: 100%;
+    display: flex;
+}
+.btn{
+    background: var(--clr-green500);
+    color: var(--clr-white);
+    border-radius: 0.7rem;
+    display: block;
+    margin-inline: auto;
+    max-width: 100%;
+    width: 32rem;
+    height: 3rem;
+    margin-top: 1.75rem;
+    font-weight: var(--fw-700);
+    font-size: 1rem;
+}
+button:hover{
+    background: var(--clr-green700);
+    cursor: pointer;
+}
+/* media */
+@media (min-width: 600px) {
+body{
+    display: grid;
+    margin-block: 8rem;
+    place-content: center;
+}
+.container{
+    width: 50%;
+    padding: 0;
+}
+.wrapper{
+    width: 37rem;
+    background: var(--clr-white);
+    flex-direction: row;
+}
+.mobile{
+    display: none;
+}
+.desk{
+    display: flex;
+    max-width: 100%;
+    height: 29.3rem;
+    width: 69rem;
+    border-radius: 1rem 0 0 1rem;
+}
+.product-info{
+    overflow: none;
+    max-width: 100%;
+}
+.btn{
+    width: 16rem;
+}
+}
